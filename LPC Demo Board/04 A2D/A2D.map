@@ -1,0 +1,38 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Sun Feb 08 19:35:22 2026
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000034
+                   .cinit    romdata   0x00001a    program   0x000004
+       .config_2007_A2D.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x00001b      
+                            0x002007    0x002007      
+            29 out of 4359 program addresses used, program memory utilization is 0%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                 MainLoop   0x00000f    program     static C:\PICKit 2 Lessons\LPC Demo Board\04 A2D\A2D.asm
+                    Start   0x000000    program     static C:\PICKit 2 Lessons\LPC Demo Board\04 A2D\A2D.asm
+             _.org_0_0016   0x000016    program     static C:\PICKit 2 Lessons\LPC Demo Board\04 A2D\A2D.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                    Start   0x000000    program     static C:\PICKit 2 Lessons\LPC Demo Board\04 A2D\A2D.asm
+                 MainLoop   0x00000f    program     static C:\PICKit 2 Lessons\LPC Demo Board\04 A2D\A2D.asm
+             _.org_0_0016   0x000016    program     static C:\PICKit 2 Lessons\LPC Demo Board\04 A2D\A2D.asm
+
+

@@ -1,0 +1,52 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Sun Feb 08 19:38:46 2026
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x00007a
+                   .cinit    romdata   0x00003d    program   0x000004
+.config_2007_REVERSIBLE.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x00003e      
+                            0x002007    0x002007      
+            64 out of 4359 program addresses used, program memory utilization is 1%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+             A2DDelayLoop   0x00001e    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+              LookingFor0   0x00002a    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+              LookingFor1   0x000030    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+                 MainLoop   0x000012    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+                   Rotate   0x000032    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+               RotateLeft   0x000039    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+              RotateRight   0x000035    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+                    Start   0x000000    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+               TenmSdelay   0x000024    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+             _.org_0_001B   0x00001b    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                    Start   0x000000    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+                 MainLoop   0x000012    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+             _.org_0_001B   0x00001b    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+             A2DDelayLoop   0x00001e    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+               TenmSdelay   0x000024    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+              LookingFor0   0x00002a    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+              LookingFor1   0x000030    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+                   Rotate   0x000032    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+              RotateRight   0x000035    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+               RotateLeft   0x000039    program     static C:\PICKit 2 Lessons\LPC Demo Board\07 Reversible\Reversible.asm
+
+

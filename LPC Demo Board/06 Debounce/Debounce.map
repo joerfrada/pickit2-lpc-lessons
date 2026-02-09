@@ -1,0 +1,48 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Sun Feb 08 19:38:31 2026
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000058
+                   .cinit    romdata   0x00002c    program   0x000004
+  .config_2007_DEBOUNCE.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x00002d      
+                            0x002007    0x002007      
+            47 out of 4359 program addresses used, program memory utilization is 1%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                 Delay1mS   0x000025    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+              EndDebounce   0x00001a    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+           LookingForDown   0x000011    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+             LookingForUp   0x000016    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+                 MainLoop   0x00000f    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+                    Start   0x000000    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+             _.org_0_0028   0x000028    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+             _.org_0_002A   0x00002a    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                    Start   0x000000    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+                 MainLoop   0x00000f    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+           LookingForDown   0x000011    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+             LookingForUp   0x000016    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+              EndDebounce   0x00001a    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+                 Delay1mS   0x000025    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+             _.org_0_0028   0x000028    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+             _.org_0_002A   0x00002a    program     static C:\PICKit 2 Lessons\LPC Demo Board\06 Debounce\Debounce.asm
+
+

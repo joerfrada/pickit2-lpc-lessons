@@ -1,0 +1,34 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Sun Feb 08 19:39:18 2026
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x00001a
+                   .cinit    romdata   0x00000d    program   0x000004
+    .config_2007_TIMER0.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x00000e      
+                            0x002007    0x002007      
+            16 out of 4359 program addresses used, program memory utilization is 0%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+              ForeverLoop   0x000006    program     static C:\PICKit 2 Lessons\LPC Demo Board\09 Timer0\Timer0.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+              ForeverLoop   0x000006    program     static C:\PICKit 2 Lessons\LPC Demo Board\09 Timer0\Timer0.asm
+
+

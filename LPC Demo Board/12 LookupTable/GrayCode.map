@@ -1,0 +1,44 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Sun Feb 08 19:41:26 2026
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x00002c
+                   .cinit    romdata   0x000016    program   0x000004
+                   .org_1       code   0x0000f7    program   0x000032
+  .config_2007_GRAYCODE.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x000017      
+                            0x0000f7    0x00010f      
+                            0x002007    0x002007      
+            50 out of 4359 program addresses used, program memory utilization is 1%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+         BinaryToGrayCode   0x0000f7    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+                 MainLoop   0x00000f    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+                    Start   0x000000    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+               TableStart   0x000100    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+             _.org_0_0011   0x000011    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                    Start   0x000000    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+                 MainLoop   0x00000f    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+             _.org_0_0011   0x000011    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+         BinaryToGrayCode   0x0000f7    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+               TableStart   0x000100    program     static C:\PICKit 2 Lessons\LPC Demo Board\12 LookupTable\GrayCode.asm
+
+
